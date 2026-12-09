@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://carloz-digital-solutions.vercel.app/sitemap.xml

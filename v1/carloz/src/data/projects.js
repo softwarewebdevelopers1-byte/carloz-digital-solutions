@@ -1,0 +1,116 @@
+// ADD PROJECTS HERE ONLY. Images are served from public/projects.
+// SAMPLE CONTENT: text below is editable placeholder copy, not verified fact.
+export const categories = [
+  "SaaS Platforms",
+  "Web Applications",
+  "Mobile Applications",
+  "AI Solutions",
+  "Business Systems",
+  "Infrastructure",
+];
+
+export const projects = [
+  {
+    id: 1,
+    slug: "lernesis",
+    title: "Lernesis",
+    subtitle: "School Management System SaaS",
+    category: "SaaS Platforms",
+    isProduct: true,
+    featured: true,
+    status: "In development",
+    year: "2025",
+    shortDescription:
+      "A multi-role platform for educational institutions covering academics, finance, results and communication.",
+    fullDescription:
+      "SAMPLE: Lernesis brings academic administration, analytics, finance, student portals, results management and communication into one platform for schools.",
+    audience: "Schools, administrators, teachers, students, parents",
+    thumbnail: "/projects/lernesis-card.jpg",
+    heroImage: "/projects/lernesis-hero.jpg",
+    gallery: [],
+    screenshots: [],
+    technologies: [
+      "React",
+      "Vite",
+      "Java",
+      "Spring Boot",
+      "Mysql",
+      "Docker",
+      "Nginx",
+      "Redis",
+    ],
+    features: [
+      "Academic administration",
+      "Finance & fees",
+      "Student portals",
+      "Results management",
+      "Analytics",
+      "Communication",
+    ],
+    problem:
+      "SAMPLE: Schools juggle disconnected tools for records, fees and reporting.",
+    objectives: [
+      "Single source of truth",
+      "Role-specific dashboards",
+      "Faster reporting",
+    ],
+    approach: "SAMPLE: Role-driven dashboards on a modular architecture.",
+    architecture: [
+      "SAMPLE: Page-based frontend modules per role",
+      "SAMPLE: REST API with role-based access",
+    ],
+    challenges: ["Many roles, one codebase"],
+    solutions: ["Shared components with permission-aware pages"],
+    outcomes: ["SAMPLE: Add verified outcomes here"],
+    projectUrl: "",
+    repositoryUrl: "",
+    tags: ["education", "saas", "dashboard"],
+  },
+  {
+    id: 2,
+    slug: "hostelix",
+    title: "Hostelix",
+    subtitle: "Hostel Management & Student Marketplace",
+    category: "Business Systems",
+    isProduct: true,
+    featured: true,
+    status: "In development",
+    year: "2025",
+    shortDescription:
+      "Connects hostel operators and university students: operations, discovery and student commerce.",
+    fullDescription:
+      "SAMPLE: Hostelix helps operators run hostels and helps students find accommodation and trade within a student marketplace.",
+    audience: "Hostel operators, university students",
+    thumbnail: "/projects/hostelix-card.jpg",
+    heroImage: "/projects/hostelix-hero.jpg",
+    gallery: [],
+    screenshots: [],
+    technologies: [
+      "React",
+      "Vite",
+      "Java",
+      "Spring Boot",
+      "Mysql",
+      "Docker",
+      "Nginx",
+    ],
+    features: [
+      "Hostel operations",
+      "Accommodation discovery",
+      "Student marketplace",
+      "Messaging",
+    ],
+    problem:
+      "SAMPLE: Students struggle to find verified housing; operators lack simple tooling.",
+    objectives: ["Easier discovery", "Simpler operations"],
+    approach:
+      "SAMPLE: Two-sided platform with operator and student experiences.",
+    architecture: ["SAMPLE: Real-time messaging over WebSockets"],
+    challenges: ["Balancing two user types"],
+    solutions: ["Separate workflows over shared data"],
+    outcomes: ["SAMPLE: Add verified outcomes here"],
+    projectUrl: "",
+    repositoryUrl: "",
+    tags: ["hostel", "marketplace", "students"],
+  },
+];

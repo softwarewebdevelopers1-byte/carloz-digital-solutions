@@ -1,0 +1,18 @@
+@media (max-width: 1024px) {
+  :root {
+    --nav-h: 68px;
+  }
+}
+@media (max-width: 640px) {
+  .section {
+    padding-block: clamp(3rem, 10vw, 4.5rem);
+  }
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .btn-row {
+    flex-direction: column;
+    width: 100%;
+  }
+}

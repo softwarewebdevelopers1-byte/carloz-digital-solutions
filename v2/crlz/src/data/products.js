@@ -1,48 +1,107 @@
-// Product URLs below are EDITABLE placeholders — do not claim live status until verified.
+// Product URLs are editable.
+// Only add a URL and claim public availability after verifying deployment.
+
 export const products = [
   {
     id: "lernesis",
     name: "LERNESIS",
-    kind: "School Management System · SaaS",
+    kind: "School Management & Academic Intelligence SaaS",
+
     summary:
-      "A multi-tenant platform for educational institutions covering academic administration, analytics, finance, student portals, results and communication.",
-    audience: "Schools, colleges and educational groups",
+      "A comprehensive, multi-tenant school management platform designed for Kenyan educational institutions. Built around CBC workflows, Lernesis brings together academic administration, examination management, school finance, analytics, SMS communication and student services in one connected ecosystem.",
+
+    audience:
+      "Primary and secondary schools, school administrators, teachers and educational institutions in Kenya",
+
     capabilities: [
-      "Academic administration",
-      "Finance & billing",
-      "Student portals",
-      "Results management",
-      "Analytics dashboards",
-      "Institution communication",
+      "Multi-tenant school management",
+      "School registration and institutional administration",
+      "Role-based dashboards and access control",
+      "CBC-aligned academic assessment",
+      "Student, class and subject management",
+      "Examination and results management",
+      "Academic performance reporting",
+      "School fee structures and financial management",
+      "Student fee accounts and payment tracking",
+      "SMS result notifications and fee reminders",
+      "School-wide analytics and performance insights",
+      "Student self-service portal",
+      "Centralized Super Admin management",
+      "Institution-specific feature access and subscription management",
     ],
-    technologies: ["React", "Spring Boot", "MySQL", "Redis"],
-    status: "In development", // EDITABLE
-    url: null, // EDITABLE: set to live URL when available
-    image:
-      "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
-    imageAlt: "Students collaborating in a modern learning environment",
+
+    technologies: [
+      "React",
+      "Vite",
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "Redis",
+      "Docker",
+      "NGINX",
+    ],
+
+    status: "Active development", // EDITABLE
+    url: null, // EDITABLE: set to verified live URL
+
+    image: "/projects/lernesis/lernesis-landing-page.png",
+    imageAlt:
+      "Lernesis school management platform showcasing its digital education management experience",
+
     accent: "emerald",
   },
+
   {
     id: "hostelix",
     name: "HOSTELIX",
-    kind: "Hostel Management & Student Marketplace",
+    kind: "Hostel Management & Student Marketplace SaaS",
+
     summary:
-      "A platform connecting hostel operators and university students — combining accommodation discovery with day-to-day hostel operations and student-oriented commerce.",
-    audience: "Hostel operators and university students",
+      "An integrated digital ecosystem connecting hostel operators with university students. Hostelix combines hostel administration, accommodation discovery, tenant and rent management, payment processing and a student-oriented marketplace.",
+
+    audience:
+      "Hostel owners, landlords, caretakers, university students, marketplace agents and collection agents",
+
     capabilities: [
-      "Accommodation discovery",
-      "Hostel operations",
-      "Booking workflows",
-      "Student marketplace",
-      "Operator dashboards",
+      "Hostel and property management",
+      "Room availability and occupancy management",
+      "Tenant registration and management",
+      "Rent tracking and payment records",
+      "Integrated payment processing",
+      "Landlord and caretaker dashboards",
+      "Student accommodation discovery",
+      "Hostel search and comparison",
+      "Room pricing and deposit management",
+      "Institution-aware accommodation discovery",
+      "Student-oriented product marketplace",
+      "Marketplace product and order management",
+      "Market agent operations",
+      "Collection agent verification workflows",
+      "QR code and manual collection verification",
+      "Order status progression and tracking",
+      "SMS notifications and payment reminders",
+      "Hostel subscription and access management",
     ],
-    technologies: ["React", "Node.js", "MongoDB", "Docker"],
-    status: "In development", // EDITABLE
-    url: null, // EDITABLE
-    image:
-      "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=1200&q=80",
-    imageAlt: "Modern student accommodation interior",
+
+    technologies: [
+      "React",
+      "Vite",
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "Docker",
+      "REST APIs",
+      "PayHero Integration",
+      "SMS Integration",
+    ],
+
+    status: "Active development", // EDITABLE
+    url: null, // EDITABLE: set to verified live URL
+
+    image: "/projects/hostelix/hostelix-landing-page.png",
+    imageAlt:
+      "Hostelix digital platform for student accommodation discovery and hostel management",
+
     accent: "lime",
   },
 ];
